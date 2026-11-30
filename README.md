@@ -1,13 +1,16 @@
 # ScanEdit Pro — Mac app downloads
 
-ScanEdit Pro lets you edit the text of scanned PDFs and scanned documents. OCR in English, Italian,
-Spanish and French runs on your device: your files are never uploaded.
+ScanEdit Pro lets you edit the text of PDFs, images and scans. In PDFs with real text (Word,
+InDesign, Illustrator) the words are read from the PDF itself; scans and images are read with OCR in
+English, Italian, Spanish and French. Everything runs on your device: your files are never uploaded.
 
 This repository only hosts the installers of the ScanEdit Pro Mac app (Apple Silicon, M1 or later).
 It contains no source code.
 
 The app requires a ScanEdit Pro Mac license. Buy one at https://www.scaneditpro.com, then enter it
 in the app with 🔑 PRO License.
+
+Each release also includes the Quick Start guide in English and Italian, as PDF and EPUB.
 
 Website: https://www.scaneditpro.com · Support: support@scaneditpro.com
 
